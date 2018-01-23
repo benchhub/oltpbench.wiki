@@ -1,0 +1,2 @@
+- won't work w/ MySQL 8.0 https://github.com/benchhub/forks/issues/2
+- JNI warning on JDK8 `[junit] WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod`
